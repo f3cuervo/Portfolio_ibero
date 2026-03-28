@@ -10,11 +10,11 @@ export default function Hero() {
 
       <h1 className="mx-auto max-w-3xl text-5xl font-bold leading-tight tracking-tight text-[var(--color-text-heading)] md:text-7xl">
         Juan Felipe{' '}
-        <span className="text-[var(--color-accent)]">Laverde</span>
+        <span className="text-[var(--color-accent)]">Laverde Bautista</span>
       </h1>
 
       <p className="mx-auto mt-6 max-w-xl text-lg leading-relaxed text-[var(--color-text-body)] md:text-xl">
-        Construyendo código que genera sonrisas y soluciones que perduran.
+        Código y creatividad ;D
       </p>
 
       <div className="mt-10 flex flex-wrap justify-center gap-4">

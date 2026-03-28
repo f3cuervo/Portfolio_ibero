@@ -17,18 +17,18 @@ export default function Contact() {
         </p>
 
         <a
-          href="mailto:juanfelipelaverde@email.com"
+          href="mailto:jlaver14@estudiante.ibero.edu.co@email.com"
           className="inline-flex items-center gap-2 rounded-lg bg-[var(--color-accent)] px-6 py-3 text-sm font-semibold text-white shadow-md transition-transform duration-200 hover:scale-105 no-underline"
         >
           <svg className="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
             <path strokeLinecap="round" strokeLinejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
           </svg>
-          juanfelipelaverde@email.com
+          jlaver14@estudiante.ibero.edu.co
         </a>
 
         <div className="mt-8 flex justify-center gap-4">
           <a
-            href="https://github.com/juanfelipelaverde"
+            href="https://github.com/f3cuervo"
             target="_blank"
             rel="noopener noreferrer"
             className="flex h-12 w-12 items-center justify-center rounded-full border border-[var(--color-border)] text-[var(--color-text-body)] transition-all duration-200 hover:border-[var(--color-accent)] hover:text-[var(--color-accent)] no-underline"
@@ -40,7 +40,7 @@ export default function Contact() {
           </a>
 
           <a
-            href="https://linkedin.com/in/juanfelipelaverde"
+            href="https://www.linkedin.com/in/juan-felipe-laverde-bautista-837993217/"
             target="_blank"
             rel="noopener noreferrer"
             className="flex h-12 w-12 items-center justify-center rounded-full border border-[var(--color-border)] text-[var(--color-text-body)] transition-all duration-200 hover:border-[var(--color-accent)] hover:text-[var(--color-accent)] no-underline"

@@ -21,7 +21,7 @@ export default function Experience() {
           </p>
 
           <p className="mt-4 max-w-2xl text-base leading-relaxed text-[var(--color-text-body)] md:text-lg">
-            Trayectoria desde mantenimiento de sistemas legados hasta la creación
+            Trayectoria desde mantenimiento de sistemas antiguos hasta la creación
             de aplicaciones profesionales desde cero bajo altos estándares de
             seguridad. Apasionado por escribir código limpio, eficiente y
             escalable que resuelva problemas reales.

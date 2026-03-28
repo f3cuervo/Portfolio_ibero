@@ -19,11 +19,11 @@ const BLOG_POSTS = [
   },
   {
     id: 3,
-    titulo: 'De sistemas legados a arquitecturas modernas',
+    titulo: 'De sistemas antiguos a arquitecturas modernas',
     extracto:
       'Lecciones aprendidas migrando aplicaciones monolíticas a microservicios.',
     contenido_completo:
-      'Migrar un sistema legado es una de las tareas más desafiantes en ingeniería de software. He tenido la oportunidad de liderar transiciones desde monolitos PHP a arquitecturas basadas en microservicios con Node.js y contenedores Docker. La lección más importante: nunca reescribas todo de golpe. La estrategia del "strangler fig pattern" permite reemplazar componentes gradualmente mientras el sistema sigue funcionando. Además, es crucial invertir en observabilidad desde el día uno — logs estructurados, métricas y alertas son tu red de seguridad. Cada migración exitosa empieza con entender profundamente el sistema existente antes de escribir una sola línea nueva.',
+      'Migrar un sistema antiguo es una de las tareas más desafiantes en ingeniería de software. He tenido la oportunidad de liderar transiciones desde monolitos PHP a arquitecturas basadas en microservicios con Node.js y contenedores Docker. La lección más importante: nunca reescribas todo de golpe. La estrategia del "strangler fig pattern" permite reemplazar componentes gradualmente mientras el sistema sigue funcionando. Además, es crucial invertir en observabilidad desde el día uno — logs estructurados, métricas y alertas son tu red de seguridad. Cada migración exitosa empieza con entender profundamente el sistema existente antes de escribir una sola línea nueva.',
   },
 ]
 
