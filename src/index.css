@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --font-heading: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: ui-monospace, Consolas, monospace;
+
+  --color-accent: #aa3bff;
+  --color-accent-light: #c084fc;
+  --color-accent-bg: rgba(170, 59, 255, 0.1);
+  --color-accent-border: rgba(170, 59, 255, 0.5);
+
+  --color-surface: #fff;
+  --color-surface-dark: #16171d;
+  --color-surface-code: #f4f3ec;
+
+  --color-text-body: #6b6375;
+  --color-text-heading: #08060d;
+  --color-border: #e5e4e7;
+  --color-social-bg: rgba(244, 243, 236, 0.5);
+}
+
+:root {
+  color-scheme: light dark;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-accent: #c084fc;
+    --color-accent-bg: rgba(192, 132, 252, 0.15);
+    --color-accent-border: rgba(192, 132, 252, 0.5);
+    --color-surface: #16171d;
+    --color-surface-code: #1f2028;
+    --color-text-body: #9ca3af;
+    --color-text-heading: #f3f4f6;
+    --color-border: #2e303a;
+    --color-social-bg: rgba(47, 48, 58, 0.5);
+  }
+}
+
+body {
+  margin: 0;
+  background: var(--color-surface);
+  color: var(--color-text-body);
+  font-family: var(--font-sans);
+}
